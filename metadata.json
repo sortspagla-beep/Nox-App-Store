@@ -1,0 +1,6 @@
+{
+  "name": "Nox Studio Control",
+  "description": "Private admin management website for Nox Studio Store with secure session authentication, Firestore management, and ImgBB media hosting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
